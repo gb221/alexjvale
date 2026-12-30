@@ -24,6 +24,47 @@ a.current {
     text-decoration: none !important;
 }
 
+.copy-email {
+    padding: 0;
+    border: none;
+    background: none;
+    font: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.copy-email-address {
+    text-decoration: underline;
+}
+
+.copy-email-icon {
+    display: inline-block;
+}
+
+@media only screen and (max-width: 382px) {
+    .copy-email-icon {
+        letter-spacing: -1px;
+    }
+}
+
+/* Pulls the brackets together so []] reads as two stacked sheets,
+   and lowers them to centre on the lowercase letters beside them */
+.copy-email-stacked {
+    transform: translateY(0.047em);
+    letter-spacing: -2px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
