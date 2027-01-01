@@ -39,8 +39,17 @@ a.current {
     text-decoration: underline;
 }
 
+/* Lowered so the brackets centre on the lowercase letters beside them.
+   Applies to every state so the brackets stay still during the effect */
 .copy-email-icon {
     display: inline-block;
+    transform: translateY(0.047em);
+}
+
+/* Cancels the shift above so words stay level with the email */
+.copy-email-word {
+    display: inline-block;
+    transform: translateY(-0.047em);
 }
 
 @media only screen and (max-width: 382px) {
@@ -49,10 +58,8 @@ a.current {
     }
 }
 
-/* Pulls the brackets together so []] reads as two stacked sheets,
-   and lowers them to centre on the lowercase letters beside them */
+/* Pulls the brackets together so []] reads as two stacked sheets */
 .copy-email-stacked {
-    transform: translateY(0.047em);
     letter-spacing: -2px;
 }
 

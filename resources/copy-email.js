@@ -28,7 +28,8 @@ document.addEventListener('DOMContentLoaded', function() {
     status.setAttribute('role', 'status');
 
     function show(text) {
-        icon.textContent = text;
+        // Words get a wrapper so they stay level with the email
+        icon.innerHTML = text.replace(/[a-z]+/, '<span class="copy-email-word">$&</span>');
         icon.classList.toggle('copy-email-stacked', text === COPY);
     }
 
